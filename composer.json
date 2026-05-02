@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "core\\": "core/",
+      "services\\": "services/",
+      "exceptions\\": "exceptions/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  }
+}
